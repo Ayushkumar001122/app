@@ -240,8 +240,8 @@ const DoctorsPage = () => {
   const [doctors, setDoctors] = useState([]);
   const [loading, setLoading] = useState(true);
   const [search, setSearch] = useState("");
-  const [selectedSpecialization, setSelectedSpecialization] = useState("");
-  const [selectedLocation, setSelectedLocation] = useState("");
+  const [selectedSpecialization, setSelectedSpecialization] = useState("all");
+  const [selectedLocation, setSelectedLocation] = useState("all");
   const [specializations, setSpecializations] = useState([]);
   const [locations, setLocations] = useState([]);
 

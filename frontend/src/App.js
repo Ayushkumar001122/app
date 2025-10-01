@@ -254,8 +254,8 @@ const DoctorsPage = () => {
     try {
       const params = new URLSearchParams();
       if (search) params.append('search', search);
-      if (selectedSpecialization) params.append('specialization', selectedSpecialization);
-      if (selectedLocation) params.append('location', selectedLocation);
+      if (selectedSpecialization && selectedSpecialization !== 'all') params.append('specialization', selectedSpecialization);
+      if (selectedLocation && selectedLocation !== 'all') params.append('location', selectedLocation);
       
       const response = await axios.get(`${API}/doctors?${params}`);
       setDoctors(response.data);
